@@ -1,6 +1,6 @@
 # 📝 Markdown to DOCX Converter
 
-Утилита для конвертации файлов Markdown в формат Microsoft Word (DOCX) на Windows 11.
+Утилита для конвертации файлов Markdown в формат Microsoft Word (DOCX) на Windows 11
 
 ## 🎯 Возможности
 
